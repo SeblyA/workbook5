@@ -10,15 +10,15 @@ public class  Fighter  {
         this.health = health;
     }
 
-    public void attack(){
-        System.out.println(name+"Attacking fighter"+powerLevel);
+    public void attack(Fighter target){
+        System.out.println(name+"Attacked"+ target.name);
     }
-    public void damage(int damage) {
-        health -= damage;
+    public void damage(Fighter target) {
+      health-=target.health;
         if (health < 0) {
             health = 0;
         }
-        System.out.println(name + "takes" + damage + "damage");
+        System.out.println(name + "takes damage");
         System.out.println("Health left:" + health);
 
     }
